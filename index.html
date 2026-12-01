@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Task Manager Extended</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Task Manager</h1>
+    <a href="statistics.html">View statistics</a>
+  </header>
+  <div id="msg" role="alert"></div>
+
+  <section>
+    <h2>Categories</h2>
+    <form id="catForm">
+      <input type="text" id="catName" placeholder="New category name" required>
+      <button class="primary">Add category</button>
+    </form>
+    <p class="desc" id="catList"></p>
+  </section>
+
+  <section>
+    <h2 id="formTitle">New task</h2>
+    <form id="taskForm">
+      <input type="text" id="title" placeholder="Title" required>
+      <input type="text" id="description" placeholder="Description (optional)">
+      <select id="category"></select>
+      <button class="primary" id="saveBtn">Add task</button>
+      <button type="button" id="cancelBtn" hidden>Cancel</button>
+    </form>
+  </section>
+
+  <section>
+    <div class="row">
+      <h2 style="margin:0;flex:1">Tasks</h2>
+      <select id="fCat" aria-label="Filter by category"></select>
+      <select id="fStatus" aria-label="Filter by status">
+        <option value="">All statuses</option>
+        <option value="false">Incomplete</option>
+        <option value="true">Completed</option>
+      </select>
+    </div>
+    <ul id="tasks"></ul>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
