@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statistics - Task Manager</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Statistics</h1>
+    <a href="index.html">Back to tasks</a>
+  </header>
+  <div id="msg" role="alert"></div>
+  <section>
+    <table>
+      <tr><th>Total tasks</th><td id="total">-</td></tr>
+      <tr><th>Completed</th><td id="done">-</td></tr>
+      <tr><th>Incomplete</th><td id="open">-</td></tr>
+      <tr><th>Completed (%)</th><td id="pct">-</td></tr>
+    </table>
+    <h2 style="margin-top:20px">Tasks per category</h2>
+    <table id="perCat"></table>
+    <p class="row"><button class="primary" id="refresh">Refresh Statistics</button></p>
+    <p class="desc">Implemented by student ID: <strong id="author"></strong></p>
+  </section>
+</main>
+<script src="statistics.js"></script>
+</body>
+</html>
